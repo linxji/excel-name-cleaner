@@ -21,6 +21,9 @@ ui.json
 # 工具数据
 .workbuddy-ai/
 
+# 本地原始素材（已导出文本版到 legacy-vba/）
+VBA版本/
+
 # 参赛材料（不公开）
 参赛填写内容.md
 
