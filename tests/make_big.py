@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """构造含 30 万个名称的大文件，用于压测。"""
 import os, re, sys, zipfile, shutil, time
 

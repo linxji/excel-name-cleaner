@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """运行历史：JSONL 存储，供界面随时回看。"""
 from __future__ import annotations
 

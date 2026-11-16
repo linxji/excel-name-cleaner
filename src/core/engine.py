@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """格式识别与统一调度：把三种引擎收敛成同一个结果对象。"""
 from __future__ import annotations
 

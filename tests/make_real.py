@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """用 WPS COM 生成真实场景样本：大量名称、外链、公式、格式。"""
 import os, sys, time
 import win32com.client as win32

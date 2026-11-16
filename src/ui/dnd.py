@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """Windows 原生文件拖放（WM_DROPFILES），纯 ctypes，无第三方依赖。
 
 两条必须遵守的约束（都是踩过的坑）：

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """把 .xlsb 转成 .xlsx —— 借用本机 Excel / WPS 的另存能力（与旧版 VBA 思路一致）。
 
 .xlsb 内部是二进制零件，纯 Python 解析风险极高；而用户的机器上只要能打开

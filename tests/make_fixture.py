@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """生成测试样本：大量名称 + 公式引用 + 格式 + 打印区域。"""
 import os, sys, random
 from openpyxl import Workbook

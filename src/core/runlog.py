@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """历史日志：按天追加，UTF-8(BOM) 便于记事本直接打开。"""
 from __future__ import annotations
 

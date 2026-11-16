@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """用 WPS 生成各种格式的复杂样本：.et(新版) / .ett / .xlsx / .xls / .et(老版)"""
 import os
 import win32com.client as win32

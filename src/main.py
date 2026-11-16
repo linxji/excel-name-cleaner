@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """Excel 名称清理工具 —— 入口。"""
 import os
 import sys

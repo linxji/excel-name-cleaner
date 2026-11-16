@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """主界面。"""
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ from ui.widgets import (Card, CheckBox, DropZone, ProgressBar, RoundedButton,
 
 APP_NAME = "Excel 名称清理工具"
 APP_VER = "v1.4.0"
-APP_AUTHOR = "Opera-Jin"
+APP_AUTHOR = "linxji"
 FOOTER_TEXT = "本地处理 · 不联网 · 不上传任何文件"
 
 # 列定义：(key, 标题, 默认宽, 对齐, 默认是否显示)

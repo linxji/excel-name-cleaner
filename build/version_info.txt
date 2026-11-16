@@ -12,15 +12,15 @@ VSVersionInfo(
   kids=[
     StringFileInfo([
       StringTable('080404B0', [
-        StringStruct('CompanyName', 'Opera-Jin'),
+        StringStruct('CompanyName', 'linxji'),
         StringStruct('FileDescription', 'Excel 名称清理工具'),
         StringStruct('FileVersion', '1.4.0.0'),
         StringStruct('InternalName', 'ExcelNameCleaner'),
-        StringStruct('LegalCopyright', '© 2026 Opera-Jin. All rights reserved.'),
+        StringStruct('LegalCopyright', '© 2026 linxji. All rights reserved.'),
         StringStruct('OriginalFilename', 'Excel名称清理工具.exe'),
         StringStruct('ProductName', 'Excel 名称清理工具'),
         StringStruct('ProductVersion', '1.4.0.0'),
-        StringStruct('Comments', 'Developer: Opera-Jin')
+        StringStruct('Comments', 'Developer: linxji')
       ])
     ]),
     VarFileInfo([VarStruct('Translation', [2052, 1200])])

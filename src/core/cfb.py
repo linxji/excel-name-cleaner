@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """极简 OLE2 复合文档（Compound File Binary）读写。
 
 .xls / 老版 .et 都是 CFB 容器，里面装着名为 "Workbook" 的 BIFF 流。

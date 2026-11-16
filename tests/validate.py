@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """用真实 Excel 打开原始文件与清理后文件，逐项比对值/公式/格式/名称。"""
 import os, sys, shutil
 import win32com.client as win32

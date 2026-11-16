@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 import sys, os, shutil
 sys.path.insert(0, "src")
 from core import ooxml

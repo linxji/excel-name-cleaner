@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """BIFF8（.xls / 老版 .et）名称清理。
 
 核心安全设计

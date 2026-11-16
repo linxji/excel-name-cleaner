@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """通用工具：大小格式化、XML 实体、ZIP 重写、原子替换。"""
 from __future__ import annotations
 

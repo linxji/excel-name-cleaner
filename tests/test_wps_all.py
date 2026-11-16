@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """WPS 全格式回归：.et(新版) / .ett / .xlsx / .xls(老版)，逐格比对 + 专项检查。"""
 import os
 import shutil

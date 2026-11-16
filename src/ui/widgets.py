@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """自绘控件：圆角按钮、复选框、拖放区、进度条。"""
 from __future__ import annotations
 

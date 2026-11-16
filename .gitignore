@@ -21,6 +21,9 @@ ui.json
 # 工具数据
 .workbuddy-ai/
 
+# 参赛材料（不公开）
+参赛填写内容.md
+
 # 系统
 .DS_Store
 Thumbs.db

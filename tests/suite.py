@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """全量回归：各类文件 + 边界情况。"""
 import os, shutil, sys, tempfile, zipfile
 sys.path.insert(0, "src")

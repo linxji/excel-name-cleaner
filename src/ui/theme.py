@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """配色与字号（浅色主题，8px 栅格）。"""
 from __future__ import annotations
 

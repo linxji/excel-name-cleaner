@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """OOXML 引擎：.xlsx / .xlsm / .xltx / .xltm 以及新版 WPS .et。
 
 设计原则

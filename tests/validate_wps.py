@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """用 WPS 打开原始/清理后文件，逐项比对数据、公式、格式、名称。"""
 import os, sys, re
 import win32com.client as win32

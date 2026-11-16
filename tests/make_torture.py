@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Author: Opera-Jin
+# Author: linxji
 """极限样本：数组公式、数据验证引用名称、条件格式、复杂函数。"""
 import os
 import win32com.client as win32
