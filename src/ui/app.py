@@ -22,7 +22,7 @@ from ui.widgets import (Card, CheckBox, DropZone, ProgressBar, RoundedButton,
                         round_points)
 
 APP_NAME = "Excel 名称清理工具"
-APP_VER = "v1.4.0"
+APP_VER = "v1.5.0"
 APP_AUTHOR = "linxji"
 FOOTER_TEXT = "本地处理 · 不联网 · 不上传任何文件"
 
