@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "engine_version": "1.5.0",
+  "git_commit": "b7d98a2",
+  "synced_at": "2026-12-01T09:09:02",
+  "files": {
+    "core/__init__.py": {
+      "sha256": "6d8472868238da8fbe74bf1f54ac33543f906203ed4943a9db71e2e2953e10d6",
+      "size": 123
+    },
+    "core/engine.py": {
+      "sha256": "00fa5aa143ba5da09d25be07c3944be69dd0723a0ce24572563b3b82af7bdc7b",
+      "size": 10319
+    },
+    "core/ooxml.py": {
+      "sha256": "f5bc695c1c00ce7f21c3607726b6d51b6204e0f7c51dabb80a5ffaff173b9f1e",
+      "size": 21650
+    },
+    "core/biff.py": {
+      "sha256": "b64ef699b28ae39da47958afae59f0cdf3d9d4b4e9f04aadd67ed99d59105f87",
+      "size": 19383
+    },
+    "core/cfb.py": {
+      "sha256": "59c3df81d6005401820eab57c37314c46dc58fad0cf6ef20d69d53df043dd991",
+      "size": 12582
+    },
+    "core/util.py": {
+      "sha256": "86d301972d8c9ff3d5567de467f39b6242e51c23fd77e664a37828877f202520",
+      "size": 5504
+    },
+    "core/history.py": {
+      "sha256": "9ace6d55b0c5626aa2b173e2bb31a9455fc6f002304144634482796353a5abdd",
+      "size": 2411
+    },
+    "core/runlog.py": {
+      "sha256": "3f5686157123a246b32e2f46d8b448817a14565b5f3c7d13a19578d83db88382",
+      "size": 3008
+    },
+    "core/xlsb.py": {
+      "sha256": "846cf448ca0d385d715eff957750102613554e757b3d3759b0cecf0bb9883e0a",
+      "size": 4450
+    }
+  }
+}

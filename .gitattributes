@@ -1,0 +1,2 @@
+# 技能包必须保持 LF：SKILL.md 的 frontmatter 用 \n 校验，CRLF 会导致解析失败
+skill/** text eol=lf

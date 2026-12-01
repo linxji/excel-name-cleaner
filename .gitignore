@@ -24,6 +24,9 @@ ui.json
 # 本地原始素材（已导出文本版到 legacy-vba/）
 VBA版本/
 
+# 技能：本机同步来源（含绝对路径，不入库）
+skill/**/engine/.sync-local.json
+
 # 参赛材料（不公开）
 参赛填写内容.md
 

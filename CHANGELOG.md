@@ -5,6 +5,36 @@
 
 ---
 
+## [v1.5.0] — 2026-12-01
+
+### 新增
+- 命令行入口 `skill/excel-name-cleaner/scripts/clean_names.py`，三个子命令：
+  - `preview` 只读预览：报告现有名称数、将删除数、保留数、外链数，不改动任何文件
+  - `apply` 执行清理
+  - `doctor` 环境自检：引擎来源与版本、pywin32、历史与日志路径
+- 全部子命令支持 `--json`，stdout 只输出一个 JSON 文档
+- WorkBuddy 技能包 `skill/excel-name-cleaner/`：可在对话里直接说「清理这个表格的名称」
+- `scripts/sync_engine.py`：同步 / 校验技能内置的引擎副本（`--check` 比对 sha256）
+- `core.__version__` 版本常量
+
+### 变更
+- 版本号升至 1.5.0（`APP_VER`、`build/version_info.txt`）
+
+### 说明
+- 命令行**默认不断开外部链接**（与 GUI 默认值相反），必须显式加 `--break-links`；
+  断链会把公式永久变成数值，不可撤销
+- 命令行的备份策略与 GUI 一致：处理前备份、成功后删除、失败保留
+- 命令行运行会写入与 GUI 同一份历史记录与日志
+
+### 验证
+- 8 种格式（xlsx / xlsm / xltx / xltm / xls / xlsb / et / ett）预览数字与执行结果一致
+- `样本_xlsx.xlsx`：464 → 删除 340、保留 124；除 `xl/workbook.xml` 外
+  **50 个部件逐字节相同**，证明数据、公式、格式零改动
+- `.xlsb` 转换：51 个名称清理完成，原 `.xlsb` 未被修改
+- 坏文件与好文件同批：坏的 `failed`、好的仍 `ok`，批次不中断
+
+---
+
 ## [v1.4.0] — 2026-11-09
 
 ### 新增

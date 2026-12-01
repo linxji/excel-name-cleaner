@@ -51,7 +51,7 @@
 
 ## 下载
 
-到 [Releases](../../releases) 下载 `Excel名称清理工具-v1.4.0.zip`，解压后双击 `Excel名称清理工具.exe` 即可。
+到 [Releases](../../releases) 下载 `Excel名称清理工具-v1.5.0.zip`，解压后双击 `Excel名称清理工具.exe` 即可。
 
 - 不需要安装 Python，不需要装 Office，不联网
 - 支持 Windows 10 / 11（32 位与 64 位）
@@ -65,6 +65,39 @@
 3. 点「开始清理」
 
 > 如果拖放没反应，通常是工具以「管理员身份」运行 —— Windows 会阻止低权限的资源管理器向高权限窗口拖文件。改用「添加文件」按钮即可。
+
+---
+
+## 命令行 / AI 助手调用
+
+除了 GUI，还提供无界面入口，可以批量跑，也可以让 AI 助手直接调用：
+
+```bash
+# 只读预览：报告将删除多少、保留多少、多少外链
+python skill/excel-name-cleaner/scripts/clean_names.py preview "某表.xlsx"
+
+# 执行清理
+python skill/excel-name-cleaner/scripts/clean_names.py apply "某表.xlsx"
+
+# 环境自检
+python skill/excel-name-cleaner/scripts/clean_names.py doctor
+```
+
+加 `--json` 得到机器可读结果。**命令行默认不断开外部链接**，需要时显式加 `--break-links`。
+
+### 安装成 WorkBuddy 技能
+
+把 `skill/excel-name-cleaner` 整个目录复制到用户技能目录：
+
+```bash
+cp -r skill/excel-name-cleaner "$HOME/.workbuddy-ai/skills/"
+```
+
+装好后在对话里说「帮我清理这个表格的无效名称」即可触发。
+技能会优先使用本仓库的 `src/` 作为引擎，仓库不在时回退到自带副本；
+两者是否一致可用 `python skill/excel-name-cleaner/scripts/sync_engine.py --check` 检查。
+
+详见 [`skill/excel-name-cleaner/SKILL.md`](skill/excel-name-cleaner/SKILL.md)。
 
 ---
 
