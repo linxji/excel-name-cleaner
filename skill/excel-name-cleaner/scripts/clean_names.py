@@ -397,7 +397,7 @@ def _human(payload, quiet=False):
                 detail = "名称 %s → 将删 %s，保留 %s" % (
                     pv["names_total"], pv["to_remove"], pv["to_keep"])
                 links = pv.get("external_links")
-                detail += " ｜ 外链 %s" % ("数量未知" if links is None else links)
+                detail += " ｜ 外链 %s" % ("未知" if links is None else links)
                 if pv.get("ext_formula_refs"):
                     detail += "（公式 %d 处）" % pv["ext_formula_refs"]
                 detail += " ｜ %s" % _size(pv.get("size_before"))
